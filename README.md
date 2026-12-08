@@ -10,11 +10,21 @@
   <img src="https://komarev.com/ghpvc/?username=sumitrao9&style=for-the-badge&color=6C63FF" />
 </p>
 
+<p>
+  <a href="https://www.linkedin.com/in/sumit-yadav-97871532b/"><img src="https://img.shields.io/badge/LinkedIn-Sumit%20Yadav-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:sumitrao9991@gmail.com"><img src="https://img.shields.io/badge/Email-sumitrao9991%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://sumitrao9.github.io/portfolio"><img src="https://img.shields.io/badge/Portfolio-sumitrao9.github.io-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+</p>
+
 </div>
 
 ## About
 
 MCA student building practical software — Python, Django, FastAPI, Next.js. Browser-automation MCP servers, invoicing APIs, job-tracking tools. Open to **high-paying CS internships (India & abroad)**.
+
+- LinkedIn: [linkedin.com/in/sumit-yadav-97871532b](https://www.linkedin.com/in/sumit-yadav-97871532b/)
+- Email: [sumitrao9991@gmail.com](mailto:sumitrao9991@gmail.com)
+- Portfolio: [sumitrao9.github.io/portfolio](https://sumitrao9.github.io/portfolio)
 
 ## Tech Stack
 
